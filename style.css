@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   
+    
+
+}
+body {
+    background-color: #1E293B;
+    color: white;
+}
+
+.head{
+    height: 10vh;
+    width: 100%;
+    position: fixed;
+    background-color: #0F172A;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+.nav-links li a{
+    text-decoration: none;
+    margin-left: 40px;
+    margin-right: 30px;
+    color: white;
+    border: 0.1rem;
+    border-radius: 0.3rem;
+    padding: 0.2rem;
+    font-size: 1.3rem;
+    
+}
+.nav-links li a:hover{
+    background-color: grey;
+
+}
+.nav-links ul{
+    list-style-type: none;
+    display: flex;  
+}
+
+.brand{
+    color: red;
+    font-size: 2rem;
+    margin-left: 2rem;
+    font: bold;
+}
+.body{
+    padding-top: 10vh;
+    height: 100vh;
+    border-bottom: solid 0.1rem;
+    
+}
+.ab{
+    margin-left: 2rem;
+    width: 100vh;
+}
+.intro{
+    padding: 35vh 0 0 5vh;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+.intro span{
+    color: aqua;
+}
+.pic{
+    height: 20rem;
+    border: solid .1rem;
+    border-radius: 50%;
+    position: absolute;
+    right: 200px;  /* Distance from the right edge */
+    top: 190px;    /* Distance from the top edge */
+    width: 300px;
+}
+.sections section{
+    flex-direction: column;
+    height: 300px;
+    border-bottom:  solid 0.1rem;
+    
+}
+.sections h2{
+    color: red;
+    margin-left: 2rem;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    padding-top: 1rem;
+}
+.sections li{
+    margin-left: 4rem;
+    margin-bottom: .5rem;
+}
+.sections p{
+    margin-left: 4rem;
+    margin-bottom: .5rem;
+    width: 120vh;
+}
+.sections h5{
+    color: #3df011  ;
+    margin-left: 4rem;
+    margin-bottom: .5rem;
+}
+.sections a{
+    margin: 10px 0 10px 80px;
+    text-decoration: underline;
+    cursor: pointer;
+    color: #38BDF8;
+    
+}
+.sections a:hover{
+    color: #7DD3FC;
+}
+.sections a:visited{
+    color: #C084FC;
+}
+#Contact .p{
+    margin-top: 1rem;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 10vh;
+}
+
+.foot{
+    background-color: lightyellow;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.brand h3 a{
+    color: red;
+    text-decoration: none;
+}
+.btn{
+    text-decoration: none;
+    color: white;
+}
+.btn{
+    margin: 0rem 0 0 8rem;
+    padding: .7rem;
+    border-radius: .5rem;
+    background-color: cornflowerblue;
+    border: none;
+    
+}
+.btn:hover{
+    background-color: darkcyan;
+}
+.btn:hover{
+    color: black;
+    cursor: pointer;
+}
+
+.btt{
+    padding: .5rem;
+    border-radius: .5rem;
+    border: black solid .1rem;
+    margin: 1rem 0 0 73rem;
+    cursor: pointer;
+    position: fixed;
+}
+
+.dark{
+    color: white;
+    background-color: #1E293B;
+}
+.light{
+    color: black;
+    background-color: white;
+}

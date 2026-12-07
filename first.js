@@ -1,6 +1,6 @@
 const btn= document.querySelector(".btt");
 let currMode= "Dark";
-btn.innerText="Light";
+btn.innerText="Light Mode";
 let body=document.querySelector("body");
 
 btn.addEventListener("click" , () => {
@@ -8,14 +8,14 @@ btn.addEventListener("click" , () => {
         currMode="Light";
         body.classList.add("light");
         body.classList.remove("dark");
-        btn.innerText="Dark";
+        btn.innerText="Dark Mode";
         
     }
     else{
         currMode="Dark";
         body.classList.add("dark");
         body.classList.remove("light");
-        btn.innerText="Light";
+        btn.innerText="Light Mode";
 
     }
     console.log(currMode);
